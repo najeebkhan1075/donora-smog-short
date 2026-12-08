@@ -1,0 +1,118 @@
+name: Render Donora Killer Smog (2K)
+on:
+  workflow_dispatch:
+jobs:
+  render:
+    name: range ${{ matrix.name }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix:
+        include:
+          - { name: "00", start: "0", end: "98", range: "0-98" }
+          - { name: "01", start: "99", end: "197", range: "99-197" }
+          - { name: "02", start: "198", end: "296", range: "198-296" }
+          - { name: "03", start: "297", end: "395", range: "297-395" }
+          - { name: "04", start: "396", end: "493", range: "396-493" }
+          - { name: "05", start: "494", end: "591", range: "494-591" }
+          - { name: "06", start: "592", end: "689", range: "592-689" }
+          - { name: "07", start: "690", end: "787", range: "690-787" }
+          - { name: "08", start: "788", end: "885", range: "788-885" }
+          - { name: "09", start: "886", end: "983", range: "886-983" }
+          - { name: "10", start: "984", end: "1081", range: "984-1081" }
+          - { name: "11", start: "1082", end: "1179", range: "1082-1179" }
+          - { name: "12", start: "1180", end: "1277", range: "1180-1277" }
+          - { name: "13", start: "1278", end: "1375", range: "1278-1375" }
+          - { name: "14", start: "1376", end: "1473", range: "1376-1473" }
+          - { name: "15", start: "1474", end: "1571", range: "1474-1571" }
+          - { name: "16", start: "1572", end: "1669", range: "1572-1669" }
+          - { name: "17", start: "1670", end: "1767", range: "1670-1767" }
+          - { name: "18", start: "1768", end: "1865", range: "1768-1865" }
+          - { name: "19", start: "1866", end: "1963", range: "1866-1963" }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+          cache: npm
+          cache-dependency-path: remotion/package-lock.json
+      - name: Install dependencies
+        working-directory: remotion
+        run: npm ci
+      - name: Install Chrome Headless Shell
+        working-directory: remotion
+        run: |
+          npx remotion browser ensure
+          BIN=$(find ~/.cache/remotion -name chrome-headless-shell -type f 2>/dev/null | head -1 || true)
+          if [ -n "$BIN" ]; then echo "CHROME_BIN=$BIN" >> "$GITHUB_ENV"; echo "chrome: $BIN"; fi
+      - name: Render frames ${{ matrix.range }} (env mode)
+        working-directory: remotion
+        env:
+          CHUNK_START: ${{ matrix.start }}
+          CHUNK_END: ${{ matrix.end }}
+          SCALE: "1.3333"
+        run: node scripts/render-frames.mjs
+      - name: Upload frames backup
+        uses: actions/upload-artifact@v4
+        with:
+          name: frames-${{ matrix.name }}
+          path: remotion/out/frames/
+          retention-days: 7
+      - name: Install ffmpeg
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - name: Encode range to mp4
+        working-directory: remotion
+        env:
+          START: ${{ matrix.start }}
+          END: ${{ matrix.end }}
+        run: |
+          COUNT=$((END - START + 1))
+          ffmpeg -y -v error -framerate 30 -start_number "$START" -i out/frames/%05d.jpeg -frames:v "$COUNT" -c:v libx264 -crf 16 -pix_fmt yuv420p "range-${{ matrix.name }}.mp4"
+          GOT=$(ffprobe -v error -count_frames -select_streams v:0 -show_entries stream=nb_read_frames -of default=noprint_wrappers=1:nokey=1 "range-${{ matrix.name }}.mp4" | tr -dc '0-9')
+          echo "range ${{ matrix.range }} encoded, frames=$GOT"
+          test "$GOT" = "$COUNT"
+      - name: Upload range mp4
+        uses: actions/upload-artifact@v4
+        with:
+          name: range-${{ matrix.name }}
+          path: remotion/range-${{ matrix.name }}.mp4
+          retention-days: 7
+  stitch:
+    name: stitch + mux + QA
+    needs: render
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+          cache: npm
+          cache-dependency-path: remotion/package-lock.json
+      - name: Check the audio mix exists
+        run: |
+          test -f audio/mix.wav || { echo "ERROR: audio/mix.wav not built yet"; exit 1; }
+      - name: Download all range mp4s
+        uses: actions/download-artifact@v4
+        with:
+          pattern: range-*
+          merge-multiple: true
+          path: ranges
+      - name: Install ffmpeg
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - name: Concatenate, mux audio, QA
+        run: |
+          python3 -m pip install -q numpy pillow
+          ls "$PWD"/ranges/range-*.mp4 | sort | awk '{print "file '\''" $0 "'\''"}' > /tmp/concat.txt
+          ffmpeg -y -v error -f concat -safe 0 -i /tmp/concat.txt -c copy silent.mp4
+          ffmpeg -y -v error -i silent.mp4 -i audio/mix.wav -map 0:v:0 -map 1:a:0 -c:v copy -c:a aac -b:a 192k donora-smog-video.mp4
+          ffprobe -v error -count_frames -select_streams v:0 -show_entries stream=nb_read_frames,width,height,r_frame_rate -show_entries format=duration,size -of default=nw=1 donora-smog-video.mp4
+          python3 remotion/scripts/short_qa.py donora-smog-video.mp4 out/donora/qa shots.json
+      - name: Upload final mp4
+        uses: actions/upload-artifact@v4
+        with:
+          name: donora-smog-final
+          path: donora-smog-video.mp4
+          retention-days: 7
