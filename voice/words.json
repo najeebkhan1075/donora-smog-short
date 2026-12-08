@@ -1,0 +1,1052 @@
+[
+ {
+  "word": "For",
+  "start": 0.0,
+  "end": 0.179
+ },
+ {
+  "word": "five",
+  "start": 0.219,
+  "end": 0.442
+ },
+ {
+  "word": "days,",
+  "start": 0.482,
+  "end": 0.75
+ },
+ {
+  "word": "a",
+  "start": 0.79,
+  "end": 0.879
+ },
+ {
+  "word": "yellow",
+  "start": 0.919,
+  "end": 1.231
+ },
+ {
+  "word": "fog",
+  "start": 1.271,
+  "end": 1.45
+ },
+ {
+  "word": "sat",
+  "start": 1.49,
+  "end": 1.668
+ },
+ {
+  "word": "on",
+  "start": 1.708,
+  "end": 1.842
+ },
+ {
+  "word": "one",
+  "start": 1.882,
+  "end": 2.061
+ },
+ {
+  "word": "Pennsylvania",
+  "start": 2.101,
+  "end": 2.681
+ },
+ {
+  "word": "town,",
+  "start": 2.721,
+  "end": 2.989
+ },
+ {
+  "word": "and",
+  "start": 3.029,
+  "end": 3.207
+ },
+ {
+  "word": "breathing",
+  "start": 3.247,
+  "end": 3.694
+ },
+ {
+  "word": "became",
+  "start": 3.734,
+  "end": 4.046
+ },
+ {
+  "word": "dangerous.",
+  "start": 4.086,
+  "end": 4.577
+ },
+ {
+  "word": "In",
+  "start": 4.577,
+  "end": 4.708
+ },
+ {
+  "word": "October",
+  "start": 4.748,
+  "end": 5.098
+ },
+ {
+  "word": "nineteen",
+  "start": 5.138,
+  "end": 5.532
+ },
+ {
+  "word": "forty-eight,",
+  "start": 5.572,
+  "end": 6.141
+ },
+ {
+  "word": "Donora",
+  "start": 6.181,
+  "end": 6.487
+ },
+ {
+  "word": "was",
+  "start": 6.527,
+  "end": 6.702
+ },
+ {
+  "word": "a",
+  "start": 6.742,
+  "end": 6.829
+ },
+ {
+  "word": "proud",
+  "start": 6.869,
+  "end": 7.132
+ },
+ {
+  "word": "steel",
+  "start": 7.172,
+  "end": 7.434
+ },
+ {
+  "word": "and",
+  "start": 7.474,
+  "end": 7.649
+ },
+ {
+  "word": "zinc",
+  "start": 7.689,
+  "end": 7.908
+ },
+ {
+  "word": "town",
+  "start": 7.948,
+  "end": 8.167
+ },
+ {
+  "word": "beside",
+  "start": 8.207,
+  "end": 8.513
+ },
+ {
+  "word": "the",
+  "start": 8.553,
+  "end": 8.728
+ },
+ {
+  "word": "Monongahela",
+  "start": 8.768,
+  "end": 9.293
+ },
+ {
+  "word": "River.",
+  "start": 9.333,
+  "end": 9.639
+ },
+ {
+  "word": "Its",
+  "start": 9.639,
+  "end": 9.807
+ },
+ {
+  "word": "mills",
+  "start": 9.847,
+  "end": 10.099
+ },
+ {
+  "word": "poured",
+  "start": 10.139,
+  "end": 10.432
+ },
+ {
+  "word": "sulfur",
+  "start": 10.472,
+  "end": 10.766
+ },
+ {
+  "word": "dioxide",
+  "start": 10.806,
+  "end": 11.142
+ },
+ {
+  "word": "and",
+  "start": 11.182,
+  "end": 11.349
+ },
+ {
+  "word": "other",
+  "start": 11.389,
+  "end": 11.641
+ },
+ {
+  "word": "fumes",
+  "start": 11.681,
+  "end": 11.933
+ },
+ {
+  "word": "into",
+  "start": 11.973,
+  "end": 12.183
+ },
+ {
+  "word": "the",
+  "start": 12.223,
+  "end": 12.39
+ },
+ {
+  "word": "valley,",
+  "start": 12.43,
+  "end": 12.766
+ },
+ {
+  "word": "as",
+  "start": 12.806,
+  "end": 12.932
+ },
+ {
+  "word": "they",
+  "start": 12.972,
+  "end": 13.182
+ },
+ {
+  "word": "had",
+  "start": 13.222,
+  "end": 13.39
+ },
+ {
+  "word": "for",
+  "start": 13.43,
+  "end": 13.597
+ },
+ {
+  "word": "years.",
+  "start": 13.637,
+  "end": 13.931
+ },
+ {
+  "word": "Then",
+  "start": 13.931,
+  "end": 14.155
+ },
+ {
+  "word": "the",
+  "start": 14.195,
+  "end": 14.374
+ },
+ {
+  "word": "wind",
+  "start": 14.414,
+  "end": 14.638
+ },
+ {
+  "word": "stopped,",
+  "start": 14.678,
+  "end": 15.082
+ },
+ {
+  "word": "and",
+  "start": 15.122,
+  "end": 15.301
+ },
+ {
+  "word": "warm",
+  "start": 15.341,
+  "end": 15.565
+ },
+ {
+  "word": "air",
+  "start": 15.605,
+  "end": 15.784
+ },
+ {
+  "word": "above",
+  "start": 15.824,
+  "end": 16.093
+ },
+ {
+  "word": "trapped",
+  "start": 16.133,
+  "end": 16.491
+ },
+ {
+  "word": "cold,",
+  "start": 16.531,
+  "end": 16.8
+ },
+ {
+  "word": "dirty",
+  "start": 16.84,
+  "end": 17.109
+ },
+ {
+  "word": "air",
+  "start": 17.149,
+  "end": 17.328
+ },
+ {
+  "word": "below.",
+  "start": 17.368,
+  "end": 17.682
+ },
+ {
+  "word": "Hills",
+  "start": 17.682,
+  "end": 17.936
+ },
+ {
+  "word": "around",
+  "start": 17.976,
+  "end": 18.273
+ },
+ {
+  "word": "Donora",
+  "start": 18.313,
+  "end": 18.61
+ },
+ {
+  "word": "held",
+  "start": 18.65,
+  "end": 18.862
+ },
+ {
+  "word": "that",
+  "start": 18.902,
+  "end": 19.114
+ },
+ {
+  "word": "poisoned",
+  "start": 19.154,
+  "end": 19.535
+ },
+ {
+  "word": "layer",
+  "start": 19.575,
+  "end": 19.83
+ },
+ {
+  "word": "in",
+  "start": 19.87,
+  "end": 19.997
+ },
+ {
+  "word": "place,",
+  "start": 20.037,
+  "end": 20.334
+ },
+ {
+  "word": "day",
+  "start": 20.374,
+  "end": 20.544
+ },
+ {
+  "word": "after",
+  "start": 20.584,
+  "end": 20.838
+ },
+ {
+  "word": "day.",
+  "start": 20.878,
+  "end": 21.09
+ },
+ {
+  "word": "Streets",
+  "start": 21.09,
+  "end": 21.561
+ },
+ {
+  "word": "vanished",
+  "start": 21.601,
+  "end": 22.131
+ },
+ {
+  "word": "in",
+  "start": 22.171,
+  "end": 22.347
+ },
+ {
+  "word": "the",
+  "start": 22.387,
+  "end": 22.623
+ },
+ {
+  "word": "smog.",
+  "start": 22.663,
+  "end": 23.016
+ },
+ {
+  "word": "People",
+  "start": 23.016,
+  "end": 23.356
+ },
+ {
+  "word": "coughed,",
+  "start": 23.396,
+  "end": 23.834
+ },
+ {
+  "word": "eyes",
+  "start": 23.874,
+  "end": 24.117
+ },
+ {
+  "word": "burned,",
+  "start": 24.157,
+  "end": 24.546
+ },
+ {
+  "word": "and",
+  "start": 24.586,
+  "end": 24.781
+ },
+ {
+  "word": "many",
+  "start": 24.821,
+  "end": 25.064
+ },
+ {
+  "word": "struggled",
+  "start": 25.104,
+  "end": 25.59
+ },
+ {
+  "word": "to",
+  "start": 25.63,
+  "end": 25.776
+ },
+ {
+  "word": "breathe.",
+  "start": 25.816,
+  "end": 26.253
+ },
+ {
+  "word": "Children",
+  "start": 26.253,
+  "end": 26.607
+ },
+ {
+  "word": "still",
+  "start": 26.647,
+  "end": 26.883
+ },
+ {
+  "word": "marched",
+  "start": 26.923,
+  "end": 27.238
+ },
+ {
+  "word": "in",
+  "start": 27.278,
+  "end": 27.396
+ },
+ {
+  "word": "a",
+  "start": 27.436,
+  "end": 27.514
+ },
+ {
+  "word": "Halloween",
+  "start": 27.554,
+  "end": 27.948
+ },
+ {
+  "word": "parade,",
+  "start": 27.988,
+  "end": 28.302
+ },
+ {
+  "word": "and",
+  "start": 28.342,
+  "end": 28.499
+ },
+ {
+  "word": "a",
+  "start": 28.539,
+  "end": 28.618
+ },
+ {
+  "word": "football",
+  "start": 28.658,
+  "end": 29.012
+ },
+ {
+  "word": "game",
+  "start": 29.052,
+  "end": 29.248
+ },
+ {
+  "word": "went",
+  "start": 29.288,
+  "end": 29.485
+ },
+ {
+  "word": "ahead",
+  "start": 29.525,
+  "end": 29.761
+ },
+ {
+  "word": "in",
+  "start": 29.801,
+  "end": 29.919
+ },
+ {
+  "word": "the",
+  "start": 29.959,
+  "end": 30.116
+ },
+ {
+  "word": "gloom.",
+  "start": 30.156,
+  "end": 30.431
+ },
+ {
+  "word": "Luckily,",
+  "start": 30.431,
+  "end": 30.838
+ },
+ {
+  "word": "doctors",
+  "start": 30.878,
+  "end": 31.239
+ },
+ {
+  "word": "and",
+  "start": 31.279,
+  "end": 31.46
+ },
+ {
+  "word": "firefighters",
+  "start": 31.5,
+  "end": 32.086
+ },
+ {
+  "word": "went",
+  "start": 32.126,
+  "end": 32.352
+ },
+ {
+  "word": "door",
+  "start": 32.392,
+  "end": 32.618
+ },
+ {
+  "word": "to",
+  "start": 32.658,
+  "end": 32.793
+ },
+ {
+  "word": "door",
+  "start": 32.833,
+  "end": 33.059
+ },
+ {
+  "word": "with",
+  "start": 33.099,
+  "end": 33.325
+ },
+ {
+  "word": "oxygen.",
+  "start": 33.365,
+  "end": 33.726
+ },
+ {
+  "word": "Unluckily,",
+  "start": 33.726,
+  "end": 34.212
+ },
+ {
+  "word": "the",
+  "start": 34.252,
+  "end": 34.429
+ },
+ {
+  "word": "fog",
+  "start": 34.469,
+  "end": 34.645
+ },
+ {
+  "word": "grew",
+  "start": 34.685,
+  "end": 34.906
+ },
+ {
+  "word": "so",
+  "start": 34.946,
+  "end": 35.079
+ },
+ {
+  "word": "thick",
+  "start": 35.119,
+  "end": 35.384
+ },
+ {
+  "word": "that",
+  "start": 35.424,
+  "end": 35.645
+ },
+ {
+  "word": "driving",
+  "start": 35.685,
+  "end": 36.038
+ },
+ {
+  "word": "through",
+  "start": 36.078,
+  "end": 36.431
+ },
+ {
+  "word": "town",
+  "start": 36.471,
+  "end": 36.692
+ },
+ {
+  "word": "became",
+  "start": 36.732,
+  "end": 37.042
+ },
+ {
+  "word": "nearly",
+  "start": 37.082,
+  "end": 37.391
+ },
+ {
+  "word": "impossible.",
+  "start": 37.431,
+  "end": 37.961
+ },
+ {
+  "word": "Twenty",
+  "start": 37.961,
+  "end": 38.418
+ },
+ {
+  "word": "people",
+  "start": 38.458,
+  "end": 38.914
+ },
+ {
+  "word": "died.",
+  "start": 38.954,
+  "end": 39.345
+ },
+ {
+  "word": "Nearly",
+  "start": 39.345,
+  "end": 39.642
+ },
+ {
+  "word": "six",
+  "start": 39.682,
+  "end": 39.851
+ },
+ {
+  "word": "thousand",
+  "start": 39.891,
+  "end": 40.272
+ },
+ {
+  "word": "of",
+  "start": 40.312,
+  "end": 40.439
+ },
+ {
+  "word": "Donora's",
+  "start": 40.479,
+  "end": 40.86
+ },
+ {
+  "word": "fourteen",
+  "start": 40.9,
+  "end": 41.281
+ },
+ {
+  "word": "thousand",
+  "start": 41.321,
+  "end": 41.702
+ },
+ {
+  "word": "residents",
+  "start": 41.742,
+  "end": 42.166
+ },
+ {
+  "word": "became",
+  "start": 42.206,
+  "end": 42.502
+ },
+ {
+  "word": "ill.",
+  "start": 42.542,
+  "end": 42.754
+ },
+ {
+  "word": "On",
+  "start": 42.754,
+  "end": 42.891
+ },
+ {
+  "word": "October",
+  "start": 42.931,
+  "end": 43.296
+ },
+ {
+  "word": "thirty-first,",
+  "start": 43.336,
+  "end": 43.975
+ },
+ {
+  "word": "rain",
+  "start": 44.015,
+  "end": 44.244
+ },
+ {
+  "word": "finally",
+  "start": 44.284,
+  "end": 44.649
+ },
+ {
+  "word": "washed",
+  "start": 44.689,
+  "end": 45.009
+ },
+ {
+  "word": "the",
+  "start": 45.049,
+  "end": 45.232
+ },
+ {
+  "word": "poisoned",
+  "start": 45.272,
+  "end": 45.683
+ },
+ {
+  "word": "air",
+  "start": 45.723,
+  "end": 45.905
+ },
+ {
+  "word": "away.",
+  "start": 45.945,
+  "end": 46.219
+ },
+ {
+  "word": "It",
+  "start": 46.219,
+  "end": 46.347
+ },
+ {
+  "word": "was",
+  "start": 46.387,
+  "end": 46.558
+ },
+ {
+  "word": "like",
+  "start": 46.598,
+  "end": 46.811
+ },
+ {
+  "word": "smoke",
+  "start": 46.851,
+  "end": 47.107
+ },
+ {
+  "word": "trapped",
+  "start": 47.147,
+  "end": 47.489
+ },
+ {
+  "word": "beneath",
+  "start": 47.529,
+  "end": 47.87
+ },
+ {
+  "word": "a",
+  "start": 47.91,
+  "end": 47.996
+ },
+ {
+  "word": "soup-pot",
+  "start": 48.036,
+  "end": 48.42
+ },
+ {
+  "word": "lid:",
+  "start": 48.46,
+  "end": 48.673
+ },
+ {
+  "word": "with",
+  "start": 48.713,
+  "end": 48.927
+ },
+ {
+  "word": "nowhere",
+  "start": 48.967,
+  "end": 49.308
+ },
+ {
+  "word": "to",
+  "start": 49.348,
+  "end": 49.476
+ },
+ {
+  "word": "rise,",
+  "start": 49.516,
+  "end": 49.772
+ },
+ {
+  "word": "every",
+  "start": 49.812,
+  "end": 50.068
+ },
+ {
+  "word": "breath",
+  "start": 50.108,
+  "end": 50.407
+ },
+ {
+  "word": "carried",
+  "start": 50.447,
+  "end": 50.789
+ },
+ {
+  "word": "more",
+  "start": 50.829,
+  "end": 51.042
+ },
+ {
+  "word": "poison.",
+  "start": 51.082,
+  "end": 51.424
+ },
+ {
+  "word": "Investigators",
+  "start": 51.424,
+  "end": 52.022
+ },
+ {
+  "word": "then",
+  "start": 52.062,
+  "end": 52.276
+ },
+ {
+  "word": "studied",
+  "start": 52.316,
+  "end": 52.658
+ },
+ {
+  "word": "Donora",
+  "start": 52.698,
+  "end": 52.998
+ },
+ {
+  "word": "house",
+  "start": 53.038,
+  "end": 53.294
+ },
+ {
+  "word": "by",
+  "start": 53.334,
+  "end": 53.462
+ },
+ {
+  "word": "house,",
+  "start": 53.502,
+  "end": 53.802
+ },
+ {
+  "word": "in",
+  "start": 53.842,
+  "end": 53.97
+ },
+ {
+  "word": "America's",
+  "start": 54.01,
+  "end": 54.438
+ },
+ {
+  "word": "first",
+  "start": 54.478,
+  "end": 54.734
+ },
+ {
+  "word": "large",
+  "start": 54.774,
+  "end": 55.031
+ },
+ {
+  "word": "study",
+  "start": 55.071,
+  "end": 55.327
+ },
+ {
+  "word": "of",
+  "start": 55.367,
+  "end": 55.496
+ },
+ {
+  "word": "an",
+  "start": 55.536,
+  "end": 55.664
+ },
+ {
+  "word": "air-pollution",
+  "start": 55.704,
+  "end": 56.303
+ },
+ {
+  "word": "disaster.",
+  "start": 56.343,
+  "end": 56.77
+ },
+ {
+  "word": "Its",
+  "start": 56.77,
+  "end": 56.925
+ },
+ {
+  "word": "lesson",
+  "start": 56.965,
+  "end": 57.236
+ },
+ {
+  "word": "helped",
+  "start": 57.276,
+  "end": 57.546
+ },
+ {
+  "word": "lead",
+  "start": 57.586,
+  "end": 57.779
+ },
+ {
+  "word": "to",
+  "start": 57.819,
+  "end": 57.935
+ },
+ {
+  "word": "federal",
+  "start": 57.975,
+  "end": 58.284
+ },
+ {
+  "word": "clean-air",
+  "start": 58.324,
+  "end": 58.711
+ },
+ {
+  "word": "laws,",
+  "start": 58.751,
+  "end": 58.983
+ },
+ {
+  "word": "and",
+  "start": 59.023,
+  "end": 59.178
+ },
+ {
+  "word": "the",
+  "start": 59.218,
+  "end": 59.372
+ },
+ {
+  "word": "Clean",
+  "start": 59.412,
+  "end": 59.644
+ },
+ {
+  "word": "Air",
+  "start": 59.684,
+  "end": 59.839
+ },
+ {
+  "word": "Act",
+  "start": 59.879,
+  "end": 60.033
+ },
+ {
+  "word": "of",
+  "start": 60.073,
+  "end": 60.189
+ },
+ {
+  "word": "nineteen",
+  "start": 60.229,
+  "end": 60.577
+ },
+ {
+  "word": "sixty-three.",
+  "start": 60.617,
+  "end": 61.119
+ },
+ {
+  "word": "Today,",
+  "start": 61.119,
+  "end": 61.47
+ },
+ {
+  "word": "Donora's",
+  "start": 61.51,
+  "end": 61.961
+ },
+ {
+  "word": "smog",
+  "start": 62.001,
+  "end": 62.252
+ },
+ {
+  "word": "museum",
+  "start": 62.292,
+  "end": 62.643
+ },
+ {
+  "word": "carries",
+  "start": 62.683,
+  "end": 63.084
+ },
+ {
+  "word": "a",
+  "start": 63.124,
+  "end": 63.224
+ },
+ {
+  "word": "simple",
+  "start": 63.264,
+  "end": 63.615
+ },
+ {
+  "word": "promise:",
+  "start": 63.655,
+  "end": 64.106
+ },
+ {
+  "word": "clean",
+  "start": 64.146,
+  "end": 64.447
+ },
+ {
+  "word": "air",
+  "start": 64.487,
+  "end": 64.687
+ },
+ {
+  "word": "started",
+  "start": 64.727,
+  "end": 65.128
+ },
+ {
+  "word": "here.",
+  "start": 65.168,
+  "end": 65.469
+ }
+]

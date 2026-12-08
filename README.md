@@ -1,0 +1,4 @@
+# Donora Killer Smog short
+Queue 4 #6 cartoon 3D short: Donora, Pennsylvania (1948) — five days of yellow smog trapped by a temperature inversion over a steel/zinc valley town, Halloween parade and football in the gloom, doctors/firefighters door to door with oxygen, 20 died and nearly 6,000 of 14,000 ill (never shown), rain on 31 October washed the air away, soup-pot-lid analogy, first large US air-pollution study, clean-air laws / Clean Air Act 1963, smog museum "clean air started here". Respectful, no bodies/death jokes.
+Composition DonoraSmogShort, 1964 frames, 30 fps, 2K 1440x2560 final.
+Workflow: ~/workspace/donora-smog-workflow-render.yml (add via GitHub web UI, trigger, watchman). 20 chunks, env-mode CHUNK_START/CHUNK_END/SCALE=1.3333, %05d.jpeg stitch, -framerate 30 before -i, no -shortest. GitHub is the render platform. Repo najeebkhan1075/donora-smog-short (no workflow files in repo push).

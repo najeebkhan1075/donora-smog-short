@@ -1,0 +1,126 @@
+{
+ "full_duration": 65.468625,
+ "sentence_sum_raw": 68.048332,
+ "scale": 0.9620900773879366,
+ "sentences": [
+  {
+   "sentence": "For five days, a yellow fog sat on one Pennsylvania town, and breathing became dangerous.",
+   "start": 0.0,
+   "end": 4.577,
+   "duration": 4.577,
+   "words": 15
+  },
+  {
+   "sentence": "In October nineteen forty-eight, Donora was a proud steel and zinc town beside the Monongahela River.",
+   "start": 4.577,
+   "end": 9.639,
+   "duration": 5.062,
+   "words": 16
+  },
+  {
+   "sentence": "Its mills poured sulfur dioxide and other fumes into the valley, as they had for years.",
+   "start": 9.639,
+   "end": 13.931,
+   "duration": 4.292,
+   "words": 16
+  },
+  {
+   "sentence": "Then the wind stopped, and warm air above trapped cold, dirty air below.",
+   "start": 13.931,
+   "end": 17.682,
+   "duration": 3.75,
+   "words": 13
+  },
+  {
+   "sentence": "Hills around Donora held that poisoned layer in place, day after day.",
+   "start": 17.682,
+   "end": 21.09,
+   "duration": 3.408,
+   "words": 12
+  },
+  {
+   "sentence": "Streets vanished in the smog.",
+   "start": 21.09,
+   "end": 23.016,
+   "duration": 1.926,
+   "words": 5
+  },
+  {
+   "sentence": "People coughed, eyes burned, and many struggled to breathe.",
+   "start": 23.016,
+   "end": 26.253,
+   "duration": 3.237,
+   "words": 9
+  },
+  {
+   "sentence": "Children still marched in a Halloween parade, and a football game went ahead in the gloom.",
+   "start": 26.253,
+   "end": 30.431,
+   "duration": 4.178,
+   "words": 16
+  },
+  {
+   "sentence": "Luckily, doctors and firefighters went door to door with oxygen.",
+   "start": 30.431,
+   "end": 33.726,
+   "duration": 3.294,
+   "words": 10
+  },
+  {
+   "sentence": "Unluckily, the fog grew so thick that driving through town became nearly impossible.",
+   "start": 33.726,
+   "end": 37.961,
+   "duration": 4.235,
+   "words": 13
+  },
+  {
+   "sentence": "Twenty people died.",
+   "start": 37.961,
+   "end": 39.345,
+   "duration": 1.384,
+   "words": 3
+  },
+  {
+   "sentence": "Nearly six thousand of Donora's fourteen thousand residents became ill.",
+   "start": 39.345,
+   "end": 42.754,
+   "duration": 3.408,
+   "words": 10
+  },
+  {
+   "sentence": "On October thirty-first, rain finally washed the poisoned air away.",
+   "start": 42.754,
+   "end": 46.219,
+   "duration": 3.465,
+   "words": 10
+  },
+  {
+   "sentence": "It was like smoke trapped beneath a soup-pot lid: with nowhere to rise, every breath carried more poison.",
+   "start": 46.219,
+   "end": 51.424,
+   "duration": 5.204,
+   "words": 18
+  },
+  {
+   "sentence": "Investigators then studied Donora house by house, in America's first large study of an air-pollution disaster.",
+   "start": 51.424,
+   "end": 56.77,
+   "duration": 5.347,
+   "words": 16
+  },
+  {
+   "sentence": "Its lesson helped lead to federal clean-air laws, and the Clean Air Act of nineteen sixty-three.",
+   "start": 56.77,
+   "end": 61.119,
+   "duration": 4.349,
+   "words": 16
+  },
+  {
+   "sentence": "Today, Donora's smog museum carries a simple promise: clean air started here.",
+   "start": 61.119,
+   "end": 65.469,
+   "duration": 4.349,
+   "words": 12
+  }
+ ]
+}

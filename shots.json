@@ -1,0 +1,86 @@
+{
+ "duration_s": 65.469,
+ "flash": [
+  137,
+  141
+ ],
+ "fps": 30,
+ "note": "1 hook yellow fog, 2 setting Donora river, 3 mills fumes, 4 inversion layers, 5 hills hold layer, 6 streets vanish cough, 7 Halloween parade football, 8 luckily oxygen door to door, 9 unluckily car in fog, 10 twenty died quiet candles, 11 rain washes away, 12 soup-pot lid analogy, 13 investigators house by house, 14 clean-air laws capitol golden, 15 museum clean air started here golden",
+ "shots": [
+  {
+   "id": 1,
+   "a": 0,
+   "b": 137
+  },
+  {
+   "id": 2,
+   "a": 137,
+   "b": 289
+  },
+  {
+   "id": 3,
+   "a": 289,
+   "b": 418
+  },
+  {
+   "id": 4,
+   "a": 418,
+   "b": 530
+  },
+  {
+   "id": 5,
+   "a": 530,
+   "b": 633
+  },
+  {
+   "id": 6,
+   "a": 633,
+   "b": 788
+  },
+  {
+   "id": 7,
+   "a": 788,
+   "b": 913
+  },
+  {
+   "id": 8,
+   "a": 913,
+   "b": 1012
+  },
+  {
+   "id": 9,
+   "a": 1012,
+   "b": 1139
+  },
+  {
+   "id": 10,
+   "a": 1139,
+   "b": 1283
+  },
+  {
+   "id": 11,
+   "a": 1283,
+   "b": 1387
+  },
+  {
+   "id": 12,
+   "a": 1387,
+   "b": 1543
+  },
+  {
+   "id": 13,
+   "a": 1543,
+   "b": 1703
+  },
+  {
+   "id": 14,
+   "a": 1703,
+   "b": 1834
+  },
+  {
+   "id": 15,
+   "a": 1834,
+   "b": 1964
+  }
+ ]
+}
